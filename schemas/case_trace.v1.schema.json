@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/wetware-hq/bindi/schemas/case_trace.v1.schema.json",
+  "$id": "https://github.com/wetwareorg/bindi/schemas/case_trace.v1.schema.json",
   "title": "bindi.case_trace.v1",
   "description": "One JSONL line in a case-run trace. Sequence-bearing fields use bindi.sequence_field.v1.",
   "type": "object",
