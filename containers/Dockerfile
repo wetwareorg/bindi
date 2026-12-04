@@ -8,7 +8,7 @@
 #
 # CONTENT-ADDRESS WARNING — READ BEFORE BUILDING.
 # The fleet's content address pins
-#   ghcr.io/wetware-hq/bindi-fleet-env@sha256:7e8762aebc3390611aafe0b67d925e567199d519e638113a80da33b86246a8e6
+#   ghcr.io/wetwareorg/bindi-fleet-env@sha256:7e8762aebc3390611aafe0b67d925e567199d519e638113a80da33b86246a8e6
 # That digest was built BEFORE the self-hosted design layer was removed from this file
 # (2026-10-21). Any rebuild from this Dockerfile therefore produces a DIFFERENT digest.
 # That is expected, not a fault — but a new digest is a new content address: record it
